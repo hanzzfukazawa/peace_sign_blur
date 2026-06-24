@@ -271,4 +271,4 @@ Feel free to use, modify, and distribute this project.
 
 ## Author
 
-Created with ❤️ using OpenCV and MediaPipe.
+Created by hanzz using OpenCV and MediaPipe.
