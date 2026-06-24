@@ -1,0 +1,100 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+.venv/
+venv/
+env/
+ENV/
+
+# Build
+
+build/
+dist/
+*.egg-info/
+
+# IDE
+
+.vscode/
+.idea/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Coverage
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Environment Variables
+
+.env
+.env.*
+
+# MediaPipe Model
+
+# Uncomment if you do not want to store the model in Git
+
+# models/hand_landmarker.task
+
+# Temporary Files
+
+*.tmp
+*.temp
+
+# OpenCV Captures
+
+captures/
+recordings/
+
+# Cache
+
+.cache/
+
+# mypy
+
+.mypy_cache/
+
+# Ruff
+
+.ruff_cache/
+
+# Pyright
+
+.pyright/
+
+# pytest
+
+.pytest_cache/
+
+# Packaging
+
+pip-wheel-metadata/
+
+# Linux
+
+*~
+
+# macOS
+
+.AppleDouble
+.LSOverride
+
+# Windows
+
+Desktop.ini
